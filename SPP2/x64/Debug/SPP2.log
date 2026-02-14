@@ -1,0 +1,99 @@
+﻿  caculate_pos.cpp
+D:\spp\SPP2 - 副本\caculate_pos.h(37,45): error C2065: “navi_body”: 未声明的标识符
+  (编译源文件“caculate_pos.cpp”)
+  
+D:\spp\SPP2 - 副本\caculate_pos.h(37,38): error C2923: "std::vector": "navi_body" 不是参数 "_Ty" 的有效 模板 类型参数
+  (编译源文件“caculate_pos.cpp”)
+      D:\spp\SPP2 - 副本\caculate_pos.h(37,45):
+      参见“navi_body”的声明
+  
+D:\spp\SPP2 - 副本\caculate_pos.h(37,38): error C2976: “std::vector'”: 模板 参数太少
+  (编译源文件“caculate_pos.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(442,7):
+      参见“std::vector”的声明
+  
+D:\spp\SPP2 - 副本\file_read.h(47,16): warning C4091: “typedef ”: 没有声明变量时忽略“obs_head”的左侧
+  (编译源文件“caculate_pos.cpp”)
+  
+D:\spp\SPP2 - 副本\file_read.h(77,16): warning C4091: “typedef ”: 没有声明变量时忽略“navi_body”的左侧
+  (编译源文件“caculate_pos.cpp”)
+  
+D:\spp\SPP2 - 副本\caculate_pos.cpp(17,20): error C2511: “void caculate_pos::caculate_sat_pos(FILE *,std::vector<navi_body,std::allocator<navi_body>>,double,double,double,FILE *)”:“caculate_pos”中没有找到重载的成员函数
+      D:\spp\SPP2 - 副本\caculate_pos.h(7,7):
+      参见“caculate_pos”的声明
+  
+  caculate_SPP.cpp
+D:\spp\SPP2 - 副本\caculate_pos.h(37,45): error C2065: “navi_body”: 未声明的标识符
+  (编译源文件“caculate_SPP.cpp”)
+  
+D:\spp\SPP2 - 副本\caculate_pos.h(37,38): error C2923: "std::vector": "navi_body" 不是参数 "_Ty" 的有效 模板 类型参数
+  (编译源文件“caculate_SPP.cpp”)
+      D:\spp\SPP2 - 副本\caculate_pos.h(37,45):
+      参见“navi_body”的声明
+  
+D:\spp\SPP2 - 副本\caculate_pos.h(37,38): error C2976: “std::vector'”: 模板 参数太少
+  (编译源文件“caculate_SPP.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(442,7):
+      参见“std::vector”的声明
+  
+D:\spp\SPP2 - 副本\file_read.h(47,16): warning C4091: “typedef ”: 没有声明变量时忽略“obs_head”的左侧
+  (编译源文件“caculate_SPP.cpp”)
+  
+D:\spp\SPP2 - 副本\file_read.h(77,16): warning C4091: “typedef ”: 没有声明变量时忽略“navi_body”的左侧
+  (编译源文件“caculate_SPP.cpp”)
+  
+D:\spp\SPP2 - 副本\caculate_SPP.cpp(23,9): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  file_read.cpp
+D:\spp\SPP2 - 副本\caculate_pos.h(37,45): error C2065: “navi_body”: 未声明的标识符
+  (编译源文件“file_read.cpp”)
+  
+D:\spp\SPP2 - 副本\caculate_pos.h(37,38): error C2923: "std::vector": "navi_body" 不是参数 "_Ty" 的有效 模板 类型参数
+  (编译源文件“file_read.cpp”)
+      D:\spp\SPP2 - 副本\caculate_pos.h(37,45):
+      参见“navi_body”的声明
+  
+D:\spp\SPP2 - 副本\caculate_pos.h(37,38): error C2976: “std::vector'”: 模板 参数太少
+  (编译源文件“file_read.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(442,7):
+      参见“std::vector”的声明
+  
+D:\spp\SPP2 - 副本\file_read.h(47,16): warning C4091: “typedef ”: 没有声明变量时忽略“obs_head”的左侧
+  (编译源文件“file_read.cpp”)
+  
+D:\spp\SPP2 - 副本\file_read.h(77,16): warning C4091: “typedef ”: 没有声明变量时忽略“navi_body”的左侧
+  (编译源文件“file_read.cpp”)
+  
+D:\spp\SPP2 - 副本\file_read.cpp(248,28): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+D:\spp\SPP2 - 副本\file_read.cpp(249,28): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+D:\spp\SPP2 - 副本\file_read.cpp(250,28): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+D:\spp\SPP2 - 副本\file_read.cpp(251,28): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+D:\spp\SPP2 - 副本\file_read.cpp(252,30): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+  SPP2.cpp
+D:\spp\SPP2 - 副本\caculate_pos.h(37,45): error C2065: “navi_body”: 未声明的标识符
+  (编译源文件“SPP2.cpp”)
+  
+D:\spp\SPP2 - 副本\caculate_pos.h(37,38): error C2923: "std::vector": "navi_body" 不是参数 "_Ty" 的有效 模板 类型参数
+  (编译源文件“SPP2.cpp”)
+      D:\spp\SPP2 - 副本\caculate_pos.h(37,45):
+      参见“navi_body”的声明
+  
+D:\spp\SPP2 - 副本\caculate_pos.h(37,38): error C2976: “std::vector'”: 模板 参数太少
+  (编译源文件“SPP2.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(442,7):
+      参见“std::vector”的声明
+  
+D:\spp\SPP2 - 副本\file_read.h(47,16): warning C4091: “typedef ”: 没有声明变量时忽略“obs_head”的左侧
+  (编译源文件“SPP2.cpp”)
+  
+D:\spp\SPP2 - 副本\file_read.h(77,16): warning C4091: “typedef ”: 没有声明变量时忽略“navi_body”的左侧
+  (编译源文件“SPP2.cpp”)
+  
+D:\spp\SPP2 - 副本\SPP2.cpp(220,13): error C2664: “void caculate_pos::caculate_sat_pos(FILE *,std::vector,double,double,double,FILE *)”: 无法将参数 2 从“std::vector<navi_body,std::allocator<navi_body>>”转换为“std::vector”
+      D:\spp\SPP2 - 副本\SPP2.cpp(220,36):
+      没有可用于执行该转换的用户定义的转换运算符，或者无法调用该运算符
+      D:\spp\SPP2 - 副本\caculate_pos.h(37,7):
+      参见“caculate_pos::caculate_sat_pos”的声明
+      D:\spp\SPP2 - 副本\SPP2.cpp(220,13):
+      尝试匹配参数列表“(FILE *, std::vector<navi_body,std::allocator<navi_body>>, double, double, double, FILE *)”时
+  
+  正在生成代码...
